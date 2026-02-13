@@ -1,0 +1,41 @@
+body {
+    background-color: rgb(255, 250, 224);
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 40px 20px;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.image-component {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: fit-content;
+}
+
+.image-component:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.image-component img {
+    width: 35rem;
+    height: auto;
+    display: block;
+    box-shadow: 0 10px 15px rgba(187, 68, 187, 0.25);
+}
+
+.image-component p {
+    text-align: center;
+}
